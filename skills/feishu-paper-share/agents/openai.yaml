@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书论文精读与分享"
+  short_description: "将论文 PDF 或链接整理成原文截图与译文对照、配有详细推导和图解的飞书分享文档"
+  default_prompt: "请用 $feishu-paper-share 把这篇论文做成逐段对照、带推导和图解的飞书分享文档。"
